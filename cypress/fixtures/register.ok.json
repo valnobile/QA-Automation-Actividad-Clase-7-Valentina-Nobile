@@ -1,0 +1,34 @@
+{
+    "cliente1": {
+        "razon_social": "Pepito Producciones SA",
+        "cuit": "30123456785",
+        "direccion": "Bv. Chocabuco 350",
+        "telefono": "3512001001",
+        "provincia": "Córdoba",
+        "localidad": "Jesús María",
+        "email": "pepitoprodsa@gmail.com",
+        "pass": "Peprod@123"
+    },
+
+    "cliente2": {
+        "razon_social": "Limon Eventos",
+        "cuit": "30876543213",
+        "direccion": "Avenida Siempreviva 742",
+        "telefono": "3516402840",
+        "provincia": "Buenos Aires",
+        "localidad": "Bahía Blanca",
+        "email": "limoneventos@gmail.com",
+        "pass": "Lemonchelo@123"
+    },
+
+    "cliente3": {
+        "razon_social": "Taylor Swift Eventos",
+        "cuit": "30555444283",
+        "direccion": "Avenida Swiftie 013",
+        "telefono": "3516402840",
+        "provincia": "Catamarca",
+        "localidad": "Andalgalá",
+        "email": "swifties@gmail.com",
+        "pass": "Taylortay@123"
+    }
+}
