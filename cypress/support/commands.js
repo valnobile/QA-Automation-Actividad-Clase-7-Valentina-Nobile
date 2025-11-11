@@ -15,9 +15,9 @@ Cypress.Commands.add('completar_datos_ubicacion', (provincia, localidad) => {
 })
 
 //command para email y password
-Cypress.Commands.add('completar_email_password', (email, password) => {
+Cypress.Commands.add('completar_email_password', (email, repemail, password, reppassword) => {
     cy.get('[data-cy="input-email"]').clear().type(email)
-    cy.get('[data-cy="input-confirmar-email"]').clear().type(email)
+    cy.get('[data-cy="input-confirmar-email"]').clear().type(repemail)
     cy.get('[data-cy="input-password"]').clear().type(password)
-    cy.get('[data-cy="input-repetir-password"]').clear().type(password)
+    cy.get('[data-cy="input-repetir-password"]').clear().type(reppassword)
 })

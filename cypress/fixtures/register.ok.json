@@ -1,34 +1,40 @@
 {
-    "cliente1": {
-        "razon_social": "Pepito Producciones SA",
-        "cuit": "30123456785",
-        "direccion": "Bv. Chocabuco 350",
-        "telefono": "3512001001",
+    "cli1": {
+        "razon_social": "Phoebe Buffay",
+        "cuit": "30888555445",
+        "direccion": "Bv. Smelly Cat 350",
+        "telefono": "3515251001",
         "provincia": "Córdoba",
-        "localidad": "Jesús María",
-        "email": "pepitoprodsa@gmail.com",
-        "pass": "Peprod@123"
+        "localidad": "Córdoba",
+        "email": "phoebebuffay5@gmail.com",
+        "repetiremail": "phoebebuffay5@gmail.com",
+        "pass": "SmellyCat@123",
+        "repetirpass": "SmellyCat@123"
     },
 
-    "cliente2": {
-        "razon_social": "Limon Eventos",
-        "cuit": "30876543213",
-        "direccion": "Avenida Siempreviva 742",
+    "cli2": {
+        "razon_social": "Chandler Bing",
+        "cuit": "30777444323",
+        "direccion": "Av. Friends 123",
         "telefono": "3516402840",
         "provincia": "Buenos Aires",
         "localidad": "Bahía Blanca",
-        "email": "limoneventos@gmail.com",
-        "pass": "Lemonchelo@123"
+        "email": "chandlerbing7@gmail.com",
+        "repetiremail": "chandlerbing7@gmail.com",
+        "pass": "ChanandlerBong@123",
+        "repetirpass": "ChanandlerBong@123"
     },
 
-    "cliente3": {
+    "cli": {
         "razon_social": "Taylor Swift Eventos",
         "cuit": "30555444283",
         "direccion": "Avenida Swiftie 013",
         "telefono": "3516402840",
         "provincia": "Catamarca",
         "localidad": "Andalgalá",
-        "email": "swifties@gmail.com",
-        "pass": "Taylortay@123"
+        "email": "swifties13@gmail.com",
+        "repetiremail": "swifties13@gmail.com",
+        "pass": "Taylortay@123",
+        "repetirpass": "Taylortay@123"
     }
 }

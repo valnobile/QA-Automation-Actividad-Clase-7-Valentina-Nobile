@@ -1,5 +1,68 @@
 {
-  "name": "Using fixtures to represent data",
-  "email": "hello@cypress.io",
-  "body": "Fixtures are a great way to mock data for responses to routes"
+  "cli1": {
+    "razon_social": "Cliente con mail ya existente",
+    "cuit": "30123456789",
+    "direccion": "Bv. Chocabuco 350",
+    "telefono": "3512001001",
+    "provincia": "Córdoba",
+    "localidad": "Jesús María",
+    "email": "pepitoprodsa@gmail.com",
+    "repetiremail": "pepitoprodsa@gmail.com",
+    "pass": "Otracontraseña123#",
+    "repetirpass": "Otracontraseña123#"
+},
+
+"cli2": {
+    "razon_social": "Cliente con contraseña incorrecta",
+    "cuit": "30123456789",
+    "direccion": "Bv. Chocabuco 350",
+    "telefono": "3512001001",
+    "provincia": "Córdoba",
+    "localidad": "Jesús María",
+    "email": "clienteerroneo@gmail.com",
+    "repetiremail": "clienteerroneo@gmail.com",
+    "pass": "otracontraseña",
+    "repetirpass": "otracontraseña"
+    
+},
+
+"cli3": {
+    "razon_social": "Cliente con mails que no coinciden",
+    "cuit": "30123456789",
+    "direccion": "Bv. Chocabuco 350",
+    "telefono": "3512001001",
+    "provincia": "Córdoba",
+    "localidad": "Jesús María",
+    "email": "clienteinc3@gmail.com",
+    "repetiremail": "clienteinc@gmail.com",
+    "pass": "Otracontraseña123#",
+    "repetirpass": "Otracontraseña123#"
+},
+
+"cli4": {
+    "razon_social": "Cliente con pass que no coinciden",
+    "cuit": "30123456789",
+    "direccion": "Bv. Chocabuco 350",
+    "telefono": "3512001001",
+    "provincia": "Córdoba",
+    "localidad": "Jesús María",
+    "email": "clienteinc4@gmail.com",
+    "repetiremail": "clienteinc4@gmail.com",
+    "pass": "Otracontraseña321#",
+    "repetirpass": "Otracontraseña123#"
+},
+
+"cli5": {
+    "razon_social": "Cliente con telefono incorrecto",
+    "cuit": "30123456789",
+    "direccion": "Bv. Chocabuco 350",
+    "telefono": "351200",
+    "provincia": "Córdoba",
+    "localidad": "Jesús María",
+    "email": "clienteinc5@gmail.com",
+    "repetiremail": "clienteinc5@gmail.com",
+    "pass": "Otracontraseña321#",
+    "repetirpass": "Otracontraseña123#"
+}
+
 }
