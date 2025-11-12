@@ -5,7 +5,7 @@ describe('Registro de Cliente', () => {
 
   })
 
-  it.skip('Registro de cliente valido con establecimiento propio', () => {
+  it('Registro de cliente valido con establecimiento propio', () => {
     cy.fixture('register.ok').then((cliente) => {
       cy.completar_datos_cliente(cliente.cli1.razon_social, cliente.cli1.cuit, cliente.cli1.direccion, cliente.cli1.telefono)
       cy.completar_datos_ubicacion(cliente.cli1.provincia, cliente.cli1.localidad)
@@ -16,7 +16,7 @@ describe('Registro de Cliente', () => {
     cy.url().should('eq', 'https://ticketazo.com.ar/auth/login')
   })
 
-  it.skip('Registro de cliente valido sin establecimiento propio', () => {
+  it('Registro de cliente valido sin establecimiento propio', () => {
     cy.fixture('register.ok').then((cliente) => {
       cy.completar_datos_cliente(cliente.cli2.razon_social, cliente.cli2.cuit, cliente.cli2.direccion, cliente.cli2.telefono)
       cy.completar_datos_ubicacion(cliente.cli2.provincia, cliente.cli2.localidad)
